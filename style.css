@@ -1,0 +1,72 @@
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(135deg, #0f766e, #134e4a);
+  color: #1f2937;
+  text-align: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, .3);
+}
+
+h1 { font-size: 2rem; letter-spacing: .5px; color: #0f766e; }
+.tagline { margin: .4rem 0 1.8rem; color: #6b7280; font-size: .95rem; }
+
+label { display: block; margin: 1.1rem 0 .4rem; font-weight: 600; font-size: .9rem; }
+
+input {
+  width: 100%;
+  padding: .85rem;
+  font-size: 1.1rem;
+  text-align: center;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  transition: border-color .2s, box-shadow .2s;
+}
+input:focus { outline: none; border-color: #0f766e; box-shadow: 0 0 0 4px #ccfbf1; }
+input.bad { border-color: #dc2626; box-shadow: 0 0 0 4px #fee2e2; }
+
+#error { min-height: 1.4rem; margin-top: .7rem; color: #dc2626; font-size: .85rem; }
+
+.buttons { display: flex; gap: .7rem; margin-top: .7rem; }
+button {
+  flex: 1;
+  padding: .85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #0f766e;
+  border: 2px solid #0f766e;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background .2s, transform .1s;
+}
+button:hover { background: #115e59; }
+button:active { transform: scale(.97); }
+button:focus-visible { outline: 3px solid #5eead4; outline-offset: 2px; }
+button.ghost { color: #0f766e; background: transparent; }
+button.ghost:hover { background: #f0fdfa; }
+
+#result {
+  margin-top: 1.8rem;
+  padding: 1.2rem;
+  background: #f0fdfa;
+  border-radius: 12px;
+}
+#result div { display: flex; flex-direction: column; gap: .15rem; padding: .4rem 0; }
+#result span { font-size: .85rem; color: #6b7280; }
+#result strong { font-size: 1.2rem; }
+#result .final strong { font-size: 2.2rem; color: #0f766e; }
+#result[hidden] { display: none; }
